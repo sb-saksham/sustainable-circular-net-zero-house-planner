@@ -146,37 +146,12 @@ generated
   
 
 ## Architecture
+ 
 
-  
 
-```text
+![Architecture Diagram](readme_assets/HousePlannerArchitecture.png)
 
-										User
 
-										 │
-										 ▼
-
-								   Planner Agent
-
-										│
-
-										├── Land Analysis
-
-										├── Water Design
-
-										├── Agroforestry Planning
-
-										├── Soil Analysis
-
-										├── Housing Design
-
-										├── Energy & Biogas
-
-										└── Validation
-
-```
-
-  
 
 ## Knowledge Sources
 
