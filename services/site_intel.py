@@ -6,7 +6,7 @@ class SiteIntelService():
     def __init__(self, llm):
         self.structured_llm = llm.with_structured_output(SiteData)
     
-    async def run(self, planner_input: PlannerInput) -> Sitedata:
+    async def run(self, planner_input: PlannerInput) -> SiteData:
         data = planner_input.model_dump()
         data["goals"] = ", ".join(data["goals"])
         messages = SITE_INTEL_PROMPT.format_messages(**data)
